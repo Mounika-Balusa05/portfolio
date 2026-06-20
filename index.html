@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mounika Balusa , Computer Science student building full-stack web applications." />
+  <meta name="author" content="Mounika Balusa" />
+  <title>Mounika Balusa's Portfolio</title>
+
+  <!-- Fonts: Sora (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Home">&lt;MB <span>/</span>&gt;</a>
+
+      <!-- Desktop nav -->
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Dark / light toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <!-- Mobile hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+     <br><br>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="hero-greeting">Hi, I'm</p>
+          <h1 class="hero-name">Mounika <span class="accent">Balusa</span></h1>
+          <p class="hero-title">Full Stack Web Developer (MERN)</p>
+          <!-- Open to work badge -->
+<span class="open-badge">
+  <span class="open-dot"></span> Open to opportunities
+</span>
+<br>
+          <br>
+          <p class="hero-sub">
+            Computer Science Student | Passionate about building
+            full-stack web applications and solving real-world problems.
+          </p>
+          <div class="hero-cta">
+            <a href="assets/resume.pdf" class="btn btn-primary" download>
+              Download Resume <i class="fa-solid fa-download"></i>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              Contact Me <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Social row -->
+          <div class="hero-socials" aria-label="Social links">
+            <a href="https://github.com/Mounika-Balusa05" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/mounika-balusa-5722872a2/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:mounikabalusa05@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            
+          </div>
+        </div>
+
+        <!-- Profile photo with orbiting tech badges -->
+        <div class="hero-visual reveal">
+          <div class="orbit">
+            <div class="avatar-ring">
+              <!-- Replace with your own photo at assets/images/profile.jpg -->
+              <img src="assets/images/profile.jpg" alt="Portrait of Aman Kumar"
+                   onerror="this.src='data:image/svg+xml;utf8,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22&gt;&lt;rect width=%22100%25%22 height=%22100%25%22 fill=%22%231b2333%22/&gt;&lt;text x=%2250%25%22 y=%2250%25%22 fill=%22%237c7cff%22 font-size=%2228%22 font-family=%22Arial%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22&gt;Photo&lt;/text&gt;&lt;/svg&gt;'" />
+            </div>
+            <span class="tech-badge badge-react"   title="React"><i class="fa-brands fa-react"></i></span>
+            <span class="tech-badge badge-node"    title="Node.js"><i class="fa-brands fa-node-js"></i></span>
+            <span class="tech-badge badge-mongo"   title="MongoDB"><i class="fa-solid fa-leaf"></i></span>
+            <span class="tech-badge badge-express" title="Express.js">ex</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-user"></i> About Me</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am Mounika Balusa, a passionate Computer Science undergraduate at Vardhaman College of Engineering. Have a strong interest in Full Stack
+              Development using the MERN stack. I love building efficient, scalable,
+              and user-friendly web applications.
+            </p>
+            <p>
+              I enjoy solving problems, learning new technologies, and turning ideas
+              into reality. I'm actively seeking internships and entry-level roles
+              where I can contribute and grow as a developer.
+            </p>
+            <div class="about-stats">
+              <div class="stat"><span class="stat-num">3</span><span class="stat-label">Projects Built</span></div>
+              <div class="stat"><span class="stat-num">2</span><span class="stat-label">Certifications</span></div>
+              
+            </div>
+          </div>
+          <div class="about-visual reveal">
+            <!-- AI familiarity highlight: punchy, visual, minimal text -->
+            <div class="ai-highlight">
+              <div class="ai-glow-icon"><i class="fa-solid fa-robot"></i></div>
+              <span class="ai-badge">AI Integration</span>
+              <h3>Gemini API</h3>
+              <p class="ai-tagline">Built an AI Interview Prep app on the MERN stack.</p>
+              <div class="ai-stack" aria-label="Tech stack">
+                <span>M</span><span>E</span><span>R</span><span>N</span>
+                <span class="ai-stack-accent">Gemini</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-code"></i> What I work with</h2>
+        <div class="skills-grid">
+          <!-- Each card is a category. JS not needed; pure markup. -->
+           <article class="skill-card reveal">
+            <h3>Languages</h3>
+            <ul>
+              <li>Java</li><li>JavaScript</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li><li>Tailwind CSS</li><li>Bootstrap</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Backend</h3>
+            <ul>
+              <li>Node.js</li><li>Express.js</li><li>REST APIs</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Database</h3>
+            <ul>
+              <li>SQL</li><li>MongoDB</li>
+            </ul>
+          </article>
+          
+          <article class="skill-card reveal">
+            <h3>Tools</h3>
+            <ul>
+              <li>Git</li><li>GitHub</li><li>VS Code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Replace your whole Projects <section> with this -->
+<section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title"><i class="fa-solid fa-folder-open"></i> Projects</h2>
+          <a href="https://github.com/Mounika-Balusa05" class="view-all" target="_blank" rel="noopener">View All</a>
+        </div>
+        <div class="projects-list">
+          <!-- Project 1: AI-Interview Prep -->
+          <article class="project-wide reveal">
+            <div class="pw-main">
+              <div class="pw-head">
+                <h3>AI-Interview Prep</h3>
+                <span class="pw-status done">Completed</span>
+              </div>
+              <p class="pw-subtitle">Full-Stack + Gemini API Project</p>
+              <p class="pw-desc">
+                <!-- ✏️ YOUR DESCRIPTION HERE -->
+                A full-stack MERN application integrating Google's Gemini API to generate
+                interview questions and provide real-time, AI-powered feedback.
+              </p>
+              <h4 class="pw-h">Key Highlights:</h4>
+              <ul class="pw-points">
+                <!-- ✏️ EDIT YOUR HIGHLIGHTS -->
+                <li>Integrated Gemini API for AI-generated questions and feedback</li>
+                <li>Built secure user authentication and session handling</li>
+                <li>Designed a clean, responsive UI with Tailwind CSS</li>
+                <li>Full CRUD with MongoDB for storing sessions and results</li>
+              </ul>
+              <h4 class="pw-h">Technologies:</h4>
+              <div class="pw-tags">
+                <span>React</span><span>Tailwind</span><span>Node.js</span>
+                <span>Express.js</span><span>MongoDB</span><span class="pw-tag-accent">Gemini API</span>
+              </div>
+              <div class="pw-actions">
+                <a href="#" target="_blank" rel="noopener" class="btn btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="https://github.com/Mounika-Balusa05/interview-prep-ai" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-brands fa-github"></i> Source Code</a>
+              </div>
+            </div>
+            <div class="pw-image">
+              <img src="assets/images/interview.png" alt="AI-Interview Prep screenshot" />
+            </div>
+            </article>
+
+          <!-- Project 2: Smart Job Application Tracker -->
+          <article class="project-wide reveal">
+            <div class="pw-main">
+              <div class="pw-head">
+                <h3>Smart Job Application Tracker</h3>
+                <span class="pw-status done">Completed</span>
+              </div>
+              <p class="pw-subtitle">Full-Stack Project</p>
+              <p class="pw-desc">
+                <!-- ✏️ YOUR DESCRIPTION HERE -->
+                A full-stack app to track job applications end to end — manage your job
+                search, track applications, schedule interviews, and set reminders.
+              </p>
+              <h4 class="pw-h">Key Highlights:</h4>
+              <ul class="pw-points">
+                <!-- ✏️ EDIT YOUR HIGHLIGHTS -->
+                <li>Track applications with status, dates, and reminders</li>
+                <li>Authentication and protected user dashboards</li>
+                <li>Full CRUD operations backed by MongoDB</li>
+                <li>RESTful API built with Express and Node.js</li>
+              </ul>
+              <h4 class="pw-h">Technologies:</h4>
+              <div class="pw-tags">
+                <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span>
+              </div>
+              <div class="pw-actions">
+                <a href="https://jobtrackr-landing.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="https://github.com/Mounika-Balusa05/Smart_Job_Application_Tracker" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-brands fa-github"></i> Source Code</a>
+              </div>
+            </div>
+            <div class="pw-image">
+              <img src="assets/images/smart.png" alt="Smart Job Application Tracker screenshot" />
+            </div>
+            </article>
+
+          <!-- Project 3: GlobeTrek -->
+          <article class="project-wide reveal">
+            <div class="pw-main">
+              <div class="pw-head">
+                <h3>GlobeTrek</h3>
+                <span class="pw-status done">Completed</span>
+              </div>
+              <p class="pw-subtitle">Frontend Project</p>
+              <p class="pw-desc">
+                <!-- ✏️ YOUR DESCRIPTION HERE -->
+                A frontend travel explorer where you can explore smarter, plan better,
+                and travel easier — with rich destination imagery and embedded maps.
+              </p>
+              <h4 class="pw-h">Key Highlights:</h4>
+              <ul class="pw-points">
+                <!-- ✏️ EDIT YOUR HIGHLIGHTS -->
+                <li>Dynamic destination images via the Unsplash API</li>
+                <li>Embedded Google Maps for each location</li>
+                <li>Responsive, mobile-friendly layout</li>
+                <li>Built with vanilla HTML, CSS, and JavaScript</li>
+              </ul>
+              <h4 class="pw-h">Technologies:</h4>
+              <div class="pw-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                <span>Unsplash API</span><span>Google Maps Embed</span>
+              </div>
+              <div class="pw-actions">
+                <a href="https://globetrek-travel-explorer.netlify.app/" target="_blank" rel="noopener" class="btn btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="https://github.com/Mounika-Balusa05/globetrek" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-brands fa-github"></i> Source Code</a>
+              </div>
+            </div>
+            <div class="pw-image">
+              <img src="assets/images/globetrek.png" alt="GlobeTrek screenshot" />
+            </div>
+            </article>
+
+        </div>
+      </div>
+    </section>
+</section>
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+        <div class="edu-list">
+
+          <!-- College -->
+          <div class="edu-card reveal">
+            <div class="edu-main">
+              <h3>Bachelor of Technology in Computer Science</h3>
+              <p class="edu-sub">Vardhaman College of Engineering</p>
+              <p class="edu-meta">2023 – 2027</p>
+            </div>
+            <span class="cgpa-badge">CGPA: 8.6</span>
+          </div>
+
+          <!-- Class 12 -->
+          <div class="edu-card reveal">
+            <div class="edu-main">
+              <h3>Intermediate (Class XII), MPC</h3>
+              <p class="edu-sub">Sri Chaitanya Junior College</p>
+              <p class="edu-meta">2021 – 2023</p>
+            </div>
+            <span class="cgpa-badge">Percentage: 93.9%</span>
+          </div>
+
+          <!-- Class 10 -->
+          <div class="edu-card reveal">
+            <div class="edu-main">
+              <h3>Secondary School (Class X)</h3>
+              <p class="edu-sub">Chaitanya High School</p>
+              <p class="edu-meta">2012– 2021</p>
+            </div>
+            <span class="cgpa-badge">GPA: 10.0</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CERTIFICATIONS ===================== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-certificate"></i> Certifications</h2>
+        <ul class="cert-list reveal">
+          <li><i class="fa-solid fa-circle-check"></i> Lingua Skill Business</li>
+          <li><i class="fa-solid fa-circle-check"></i> React (Basic) — HackerRank</li>
+          <li><i class="fa-solid fa-circle-check"></i> JavaScript (Basic) — HackerRank</li>
+          <li><i class="fa-solid fa-circle-check"></i> Responsive Web Design — freeCodeCamp</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title"><i class="fa-solid fa-envelope"></i> Contact Me</h2>
+        <div class="contact-grid">
+          <!-- Contact info -->
+          <div class="contact-info reveal">
+            <a class="contact-item" href="mailto:aman.kumar@example.com">
+              <span class="ci-icon"><i class="fa-solid fa-envelope"></i></span>
+              <span><strong>Email</strong><br>mounikabalusa05@gmail.com</span>
+            </a>
+            <a class="contact-item" href="tel:+919876543210">
+              <span class="ci-icon"><i class="fa-solid fa-phone"></i></span>
+              <span><strong>Phone</strong><br>+91 8522998831</span>
+            </a>
+            <a class="contact-item" href="https://www.linkedin.com/in/mounika-balusa-5722872a2/" target="_blank" rel="noopener">
+              <span class="ci-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+              <span><strong>LinkedIn</strong><br>linkedin.com/in/mounika-balusa-5722872a2/</span>
+            </a>
+            <a class="contact-item" href="https://github.com/Mounika-Balusa05" target="_blank" rel="noopener">
+              <span class="ci-icon"><i class="fa-brands fa-github"></i></span>
+              <span><strong>GitHub</strong><br>github.com/Mounika-Balusa05</span>
+            </a>
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Built with ❤️ by Mounika Balusa</p>
+      <div class="footer-socials">
+        <a href="https://github.com/aman-kumar" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/aman-kumar" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://twitter.com/aman-kumar" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
