@@ -805,3 +805,40 @@ input:focus-visible, textarea:focus-visible {
   .project-wide { grid-template-columns: 1fr; }
   .pw-image { order: -1; }
 }
+
+/* Paste at the very END of your style.css */
+
+/* =========================================================
+   21. HERO PROFILE INFO CARD (replaces photo orbit)
+   ========================================================= */
+.profile-card {
+  width: 100%;
+  max-width: 380px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+  background-image: radial-gradient(120% 80% at 100% 0%, var(--accent-soft), transparent 60%);
+}
+.pc-name {
+  font-family: var(--font-display);
+  font-size: 1.5rem; font-weight: 800; margin-bottom: 0.3rem;
+}
+.pc-tag { color: var(--text-soft); font-size: 0.92rem; }
+.pc-divider {
+  height: 1px; background: var(--border); margin: 1.3rem 0;
+}
+.pc-rows { display: flex; flex-direction: column; gap: 1.2rem; }
+.pc-row { display: flex; align-items: flex-start; gap: 0.9rem; }
+.pc-ic {
+  width: 40px; height: 40px; flex-shrink: 0; border-radius: 10px;
+  display: grid; place-items: center; font-size: 1rem;
+  background: var(--accent-soft); color: var(--accent);
+}
+.pc-row > div { display: flex; flex-direction: column; }
+.pc-label {
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em;
+  color: var(--text-faint); text-transform: uppercase;
+}
+.pc-val { color: var(--text); font-size: 0.92rem; word-break: break-word; }
